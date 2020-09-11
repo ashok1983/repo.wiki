@@ -1,6 +1,7 @@
 Links for coding interview 
 
 * https://www.interviewbit.com/tutorial/cap-theorem/
+* https://syedali.net/engineer-interview-questions/
 
 * https://github.com/jwasham/coding-interview-university
 
