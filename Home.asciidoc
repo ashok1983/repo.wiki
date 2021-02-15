@@ -1,1 +1,3 @@
-Welcome to the repo wiki!
+Kubernetes TLS example :
+
+https://github.com/kubernetes/examples/tree/master/staging/https-nginx/
